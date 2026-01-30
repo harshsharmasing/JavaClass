@@ -24,7 +24,7 @@ public class Main {
             String user = log[0];
             map.put(user, map.getOrDefault(user, 0) + 1);
         }
-
+        
         String activeUser = "";
         int max = 0;
 
@@ -39,3 +39,4 @@ public class Main {
         System.out.println("Activity Count: " + max);
     }
 }
+
